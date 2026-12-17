@@ -6,6 +6,7 @@ import HelloWorld from './components/HelloWorld.vue'
 
 // 这是 main 分支的修改// 这是 feature/add 分支的修改
 // 这是 main 分支的修改
+// main分支第二次独立修改
 </script>
 
 <template>
