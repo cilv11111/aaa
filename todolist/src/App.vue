@@ -12,4 +12,7 @@ import HelloWorld from './components/HelloWorld.vue'
 
 <template>
   <HelloWorld />
+  <div>
+    <h1>hello world1</h1>
+  </div>
 </template>
